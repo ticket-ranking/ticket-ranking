@@ -20,7 +20,7 @@ Ticket Ranking is a transparent comparison platform for micropayment cash-out se
 We aim to eliminate information asymmetry in the micropayment cash-out market and create an environment where users can make rational choices.
 
 ## Visit Our Platform | 웹사이트 방문
-🔗 [티켓랭킹에서 최적의 업체 찾기](https://ticket-ranking.co.kr)
+🔗 [소액결제 현금화](https://ticket-ranking.co.kr)
 
 ## Contact | 문의
 웹사이트를 통해 문의하실 수 있습니다.
